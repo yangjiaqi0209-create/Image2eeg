@@ -1,0 +1,17 @@
+{
+  "title": "Predicting Subject-Specific EEG Responses to Natural Visual Stimuli",
+  "creators": [
+    {"name": "Yang, Jiaqi"},
+    {"name": "Peng, Hanchuan"},
+    {"name": "Bai, Baodan"}
+  ],
+  "description": "Image2EEG provides the source code for subject-specific prediction of trial-averaged visual EEG responses from natural images. The revised framework includes training, evaluation, baseline comparisons and ablations on THINGS-EEG2 and Alljoined-1.6M. Version v1.0.1 adds the model card and citation metadata to the revised code. Trained model weights remain available in the GitHub v1.0.0 release: https://github.com/yangjiaqi0209-create/Image2eeg/releases/tag/v1.0.0. The project code is Apache-2.0; third-party code under experiments/external_baselines/upstream/ is CC BY-NC 4.0. See LICENSE and NOTICE for details. External datasets and pretrained weights retain their respective terms.",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "electroencephalography",
+    "visual neural encoding",
+    "machine learning",
+    "subject-specific EEG prediction"
+  ]
+}

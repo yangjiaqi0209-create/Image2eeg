@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version of the Image2EEG repository."
+type: software
+title: "Predicting Subject-Specific EEG Responses to Natural Visual Stimuli"
+authors:
+  - family-names: Yang
+    given-names: Jiaqi
+  - family-names: Peng
+    given-names: Hanchuan
+  - family-names: Bai
+    given-names: Baodan
+version: "1.0.1"
+repository-code: "https://github.com/yangjiaqi0209-create/Image2eeg"
+url: "https://github.com/yangjiaqi0209-create/Image2eeg"
+abstract: "Image2EEG provides code for subject-specific prediction of trial-averaged visual EEG responses from natural images, including training, evaluation, baseline comparisons and ablations on THINGS-EEG2 and Alljoined-1.6M. Version 1.0.1 adds documentation and citation metadata to the revised source code; the trained model weights remain available in the v1.0.0 GitHub release. See LICENSE and NOTICE for licensing and third-party exceptions."
+keywords:
+  - electroencephalography
+  - visual neural encoding
+  - machine learning
+  - subject-specific EEG prediction
